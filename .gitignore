@@ -1,0 +1,11 @@
+/.phpunit.cache
+/vendor
+/node_modules
+/build
+/.phpactor.json
+/.idea
+/.vscode
+/.zed
+.DS_Store
+*.log
+.php-cs-fixer.cache
