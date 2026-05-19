@@ -2,7 +2,7 @@
 
 > Production-grade database transfer package for Laravel — MySQL export, gzip compression, AWS RDS import, streaming, checkpoints, and parallel dump orchestration.
 
-[![PHP](https://img.shields.io/badge/PHP-8.3+-blue?style=flat&logo=php)](https://php.net)
+[![PHP](https://img.shields.io/badge/PHP-8.2+-blue?style=flat&logo=php)](https://php.net)
 [![Laravel](https://img.shields.io/badge/Laravel-10.x%2F11.x%2F12.x%2F13.x-red?style=flat&logo=laravel)](https://laravel.com)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat)](LICENSE)
 
@@ -31,7 +31,7 @@
 
 ## Requirements
 
-- PHP 8.3+
+- PHP 8.2+
 - Laravel 10.x, 11.x, 12.x, or 13.x
 - `mysqldump`, `mysql`, and `gzip` binaries in system PATH
 
